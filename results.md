@@ -1,7 +1,7 @@
 ## mattbierner - Feb 20, 2014
-hashtrie - 0.1.2
-hamt -  0.0.0
-persistent-hash-trie - 0.4.2
+* hashtrie - 0.1.2
+* hamt -  0.0.0
+* persistent-hash-trie - 0.4.2
 
 ```
 Get nth

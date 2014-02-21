@@ -105,7 +105,7 @@ mori hash_map(1000)           :          384.36 +/- 0.44% op/s
 hashtrie(10000)               :           88.72 +/- 1.47% op/s
 hamt(10000)                   :           19.56 +/- 6.69% op/s
 persistent-hash-trie(10000)   :          254.50 +/- 1.54% op/s
-moro hash_map(10000)          :           36.79 +/- 1.02% op/s
+mori hash_map(10000)          :           36.79 +/- 1.02% op/s
 ```
 
 ## mattbierner - Feb 20, 2014
